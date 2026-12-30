@@ -46,6 +46,7 @@ file with the same format can be added with `--extra`:
 ```json
 {"prompt": [{"role": "user", "content": "..."}], "label": "42"}
 ```
+`label` here is the ground-truth.
 
 ## Training
 
