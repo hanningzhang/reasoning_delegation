@@ -1,0 +1,18 @@
+model:
+  base_url: ${ORCHESTRATOR_BASE_URL}
+  model_id: orchestrator
+  extra_body:
+    max_tokens: 8192
+
+judge:
+  base_url: ${JUDGE_BASE_URL}
+  api_key: ${JUDGE_API_KEY}
+  model_id: ${JUDGE_MODEL}
+
+user_agent_model:
+  base_url: ${JUDGE_BASE_URL}
+  api_key: ${JUDGE_API_KEY}
+  model_id: ${USER_AGENT_MODEL}
+
+sandbox:
+  enabled: true
